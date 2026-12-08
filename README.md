@@ -6,6 +6,14 @@
 [![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
 
+> [!IMPORTANT]
+> **Contribution & Maintenance Policy:** This project is solo-maintained on a best-effort basis.
+> - **Bug fixes only:** Pull requests are only accepted for bugs that have a **confirmed** GitHub Issue first.
+> - **Feature requests:** Share ideas in [GitHub Discussions (Ideas)](https://github.com/iamteedoh/videoMerge/discussions/categories/ideas) — unsolicited feature PRs will be closed without review.
+> - **Want custom features?** Forking under the GPLv3 license is welcomed and encouraged (forks are self-supported).
+>
+> Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+
 Merge segmented video clips back into one full-length file per folder, using
 ffmpeg. Point it at a directory and it finds the video files in that directory
 and in each first-level subfolder, sorts them naturally (`clip_2` before
